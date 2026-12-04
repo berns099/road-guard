@@ -26,5 +26,4 @@
 | `*/summary.json`, `*/by_*.csv`, `*/per_frame.csv` | Test evaluation outputs (overall, by family, by object size, per frame) |
 | `*/overlays/` | Example predictions |
 
-**Missing:** the training notebook itself. Khushi, please add it here.
 Checkpoints (`best_model.pt`, 15 MB each) are kept on Google Drive, not in git.

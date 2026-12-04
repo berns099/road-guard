@@ -1,0 +1,7 @@
+arch,held_out,models,spearman_rho,pairs_agree,pairs
+unet,special,6,0.771,12,15
+unet,home,6,0.371,10,15
+unet,animal,6,0.2,9,15
+segformer,special,6,-0.371,7,15
+segformer,home,6,0.657,11,15
+segformer,animal,6,0.429,9,15

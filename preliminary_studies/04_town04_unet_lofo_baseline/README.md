@@ -5,7 +5,7 @@
 - **Method:** Small U-Net (GroupNorm), full resolution, Adam, batch size 2, animal family held out.
   Trains only on `lofo_split=train`, selects the checkpoint on validation AP, never looks at test.
 - **Finding:** Established the leave-one-family-out protocol and checkpoint selection on validation AP,
-  both used in the final study. Fill in: the validation AP reached.
+  both used in the final study.
 - **Status:** Completed.
 
 | File | What it is |

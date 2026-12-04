@@ -1,0 +1,13 @@
+arch,held_out,seed,teacher_lead,student_gain,student_beats_teacher
+unet,special,42,0.0501,0.0186,False
+unet,special,43,0.0499,-0.0182,False
+unet,home,42,0.0301,-0.0108,False
+unet,home,43,-0.0491,0.0077,True
+unet,animal,42,0.094,0.0568,False
+unet,animal,43,0.0293,0.0389,True
+segformer,special,42,0.0069,-0.0147,False
+segformer,special,43,0.0184,0.0233,True
+segformer,home,42,0.0489,0.0145,False
+segformer,home,43,0.0264,0.057,True
+segformer,animal,42,0.0239,0.0135,False
+segformer,animal,43,0.0145,0.0382,True
