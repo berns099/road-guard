@@ -16,14 +16,9 @@ work; they are not needed to reproduce the reported results.
 | [03_town04_segformer_baseline_eval](03_town04_segformer_baseline_eval) | Bernard Yu | Oct 2026 | How good is an RGB SegFormer-B0 baseline on Town04? | Test pixel AP 0.061 (random = 0.049): the baseline had collapsed to predicting background. Pointed to focal loss, oversampling and better checkpoint selection. |
 | [04_town04_unet_lofo_baseline](04_town04_unet_lofo_baseline) | Nokessa Soumahoro | Nov 2026 | Can a small U-Net trained from scratch work under leave-one-family-out? | First U-Net LOFO run (animal held out) with checkpoint selection on validation AP. |
 | [05_town04_segformer_rgb_student](05_town04_segformer_rgb_student) | Khushi Kumari | Oct 2026 | Can training changes fix the baseline collapse? | Focal + Dice on anomaly frames, oversampling and AP-based selection avoided the collapse (val AP 0.197 vs. 0.170) and improved medium-sized objects (AP 0.148 vs. 0.030). |
-
-### Follow-up on the final results
-
-Unlike the folders above, this one analyzes the final 3-town results (`../results/runs/`).
-
-| Folder | Author | Date | Question | Finding / what it adds |
-|---|---|---|---|---|
 | [06_final_results_followup](06_final_results_followup) | Yi Heng Joshua Wu | Dec 2026 | Does validation predict the unseen family? Does the student's gain follow the teacher's depth advantage? | Validation ranks models the same as test only 64% of the time; student gain is only weakly related to teacher lead (ρ = 0.17). Adds two limitations and a future-work control. |
+| [07_town04_family_composition](07_town04_family_composition) | Yi Heng Joshua Wu | Dec 2026 | What makes the special family hard, besides the split? | Special is a catch-all (13 object types in 14 scenarios) with much larger objects (median 282 px vs. 12 px for home). The preliminary special-held-out model missed 7 of 13 special objects, 77% of special frames. Lays out three confounded explanations for H3 (split, object variety, object scale) and flags 2 possible data artifacts. |
+
 
 Authors, dates and findings follow the final report's contribution statement and each study's
 output files. Each author: please check your own row and folder README.
