@@ -1,0 +1,10 @@
+# unet.yaml: U-Net trained from scratch. Extends base.yaml.
+inherit: base.yaml
+
+experiment:
+  name: unet
+
+model:
+  architecture: unet
+  base_channels: 32   # width of the first encoder stage; doubles at each downsampling
+  pretrained: false   # no pretrained weights

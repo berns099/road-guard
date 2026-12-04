@@ -1,0 +1,10 @@
+{
+  "scenario": "Scenario_375511af-de86-46ba-a466-057da777c3ce",
+  "frame": "6985",
+  "original_path": "AnoVox_Static_Mono_Town04/Scenario_375511af-de86-46ba-a466-057da777c3ce/DEPTH_CAM(0, 0, 1.8)(0, 0, 0)_7834379669356913156/DEPTH_CAM(0, 0, 1.8)(0, 0, 0)_7834379669356913156_6985.png",
+  "reduced_path": "RoadGuard_Town04/val/Static/Scenario_375511af-de86-46ba-a466-057da777c3ce/Depth/6985.png",
+  "original_sha256": "1816085e7d2ea38f917d7335f6e0ca7e1d218a7d207781418b62c66429970073",
+  "reduced_sha256": "1816085e7d2ea38f917d7335f6e0ca7e1d218a7d207781418b62c66429970073",
+  "identical_bytes": true,
+  "identical_pixels": true
+}

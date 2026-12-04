@@ -1,0 +1,7 @@
+arch,role,mean,seed42,seed43
+unet,baseline,0.532,0.529,0.535
+unet,student,0.547,0.55,0.544
+unet,teacher,0.566,0.587,0.545
+segformer,baseline,0.591,0.597,0.585
+segformer,student,0.613,0.601,0.625
+segformer,teacher,0.614,0.623,0.605

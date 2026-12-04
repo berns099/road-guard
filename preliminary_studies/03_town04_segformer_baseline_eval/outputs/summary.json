@@ -1,0 +1,40 @@
+{
+  "checkpoint": "/content/drive/MyDrive/RoadGuard_Dataset/checkpoints/segformer_b0_baseline/best_model.pt",
+  "checkpoint_epoch": 3,
+  "eval_split": "test",
+  "calibration_split": "val",
+  "frames": 1800,
+  "calibration": {
+    "AP": 0.1700649281041354,
+    "AUROC": 0.6798393939451186,
+    "FPR95": 1.0,
+    "best_F1": 0.3190038803477578,
+    "best_F1_threshold": 0.00018545737724611887,
+    "anomaly_pixels": 120081
+  },
+  "pixel_level": {
+    "AP": 0.06100034170500162,
+    "AUROC": 0.55605801493554,
+    "FPR95": 1.0,
+    "best_F1": 0.1591283606465805,
+    "best_F1_threshold": 6.274324505340965e-09,
+    "anomaly_pixels": 34602162,
+    "threshold": 0.00018545737724611887,
+    "IoU": 0.0003143110252957294,
+    "F1": 0.0006284245298331659
+  },
+  "false_alarms": {
+    "normality_frames": 1000,
+    "pixel_FPR": 8.015950520833333e-05,
+    "frames_flagged": 0.128,
+    "mean_pred_pixels": 31.52
+  },
+  "image_level": {
+    "frames": 1626,
+    "positives": 251,
+    "ignored_tiny": 174,
+    "AUROC_topk": 0.3803317638536762,
+    "TPR": 0.035856573705179286,
+    "FPR": 0.10036363636363636
+  }
+}

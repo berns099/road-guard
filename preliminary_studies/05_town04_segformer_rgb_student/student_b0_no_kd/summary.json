@@ -1,0 +1,40 @@
+{
+  "checkpoint": "/content/drive/MyDrive/RoadGuard_Dataset/checkpoints/student_b0_no_kd/best_model.pt",
+  "checkpoint_epoch": 4,
+  "eval_split": "test",
+  "calibration_split": "val",
+  "frames": 1800,
+  "calibration": {
+    "AP": 0.19682863544788612,
+    "AUROC": 0.8164585239671108,
+    "FPR95": 0.7308603770652428,
+    "best_F1": 0.33164993498920203,
+    "best_F1_threshold": 0.9278417790281234,
+    "anomaly_pixels": 120081
+  },
+  "pixel_level": {
+    "AP": 0.05714836851876767,
+    "AUROC": 0.5414740509566842,
+    "FPR95": 0.8241129973230396,
+    "best_F1": 0.10748780545833375,
+    "best_F1_threshold": 0.08089116007680755,
+    "anomaly_pixels": 34602162,
+    "threshold": 0.9278417790281234,
+    "IoU": 0.00037681089543210725,
+    "F1": 0.0007533379249261602
+  },
+  "false_alarms": {
+    "normality_frames": 1000,
+    "pixel_FPR": 0.0001519622802734375,
+    "frames_flagged": 0.149,
+    "mean_pred_pixels": 59.754
+  },
+  "image_level": {
+    "frames": 1626,
+    "positives": 251,
+    "ignored_tiny": 174,
+    "AUROC_topk": 0.47500760593987684,
+    "TPR": 0.10756972111553785,
+    "FPR": 0.12218181818181818
+  }
+}

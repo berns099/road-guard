@@ -1,0 +1,16 @@
+# segformer_b0.yaml: SegFormer-B0 with an ImageNet-pretrained encoder. Extends base.yaml.
+inherit: base.yaml
+
+experiment:
+  name: segformer
+
+model:
+  architecture: segformer
+  pretrained: true
+  # TODO(owner of the training code): record the exact pretrained weights used,
+  # e.g. "nvidia/mit-b0" (ImageNet encoder). The early Town04 notebook used
+  # "nvidia/segformer-b0-finetuned-ade-512-512" (ADE20K), which would NOT match the report.
+  # TODO: say how the teacher's 4th input channel (depth) is added to the pretrained stem.
+  #
+  # Note: the stored run config also contains base_channels: 32 for SegFormer.
+  # It is a U-Net setting left over in the shared config and has no effect here.

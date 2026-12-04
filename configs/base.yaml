@@ -1,0 +1,50 @@
+# base.yaml: settings shared by every run in the final study.
+#
+# Source: copied from the "config" block stored in results/runs/*.json. All 12 runs
+# used these values; only model.architecture, seed and lofo_family differed.
+# Report reference: section 2.1 ("Training recipe").
+#
+# Run-specific values come from the command line, not from this file:
+#   --arch {unet, segformer}  --holdout {animal, home, special}  --seed {42, 43}
+
+experiment:
+  roles: [teacher, baseline, student]   # trained in this order in one run; the student needs the teacher
+
+data:
+  image_size: [384, 576]   # training/inference input (H, W); downscaled from 512x768 to save compute
+  eval_native: true        # upsample predictions back to 512x768 and score against the original masks
+  batch_size: 16
+  num_workers: 8
+  augment:
+    brightness: 0.2        # color jitter, +/-20%
+    contrast: 0.2
+    saturation: 0.2
+    crop_min_scale: 0.75   # random crop to 75-100% of the image, always keeping the whole anomaly
+    probability: 0.5       # jitter + crop are applied together to a random 50% of images
+                           # (horizontal flip is also used; see report 2.1)
+
+teacher:                   # RGB + depth model; depth is perturbed so the teacher doesn't over-trust it
+  depth_noise_std_m: 1.0           # Gaussian noise added to depth, in meters
+  depth_dropout_probability: 0.3   # chance that depth dropout is applied to an image
+  depth_dropout_fraction: 0.2      # fraction of the depth map zeroed out when dropout is applied
+
+student:                   # RGB-only model trained with logit distillation from the teacher
+  kd_weight: 0.5           # lambda in L = (1 - lambda) * L_seg + lambda * T^2 * KL(teacher || student)
+  temperature: 2.0         # T; fixed in advance, not tuned (a stated limitation)
+
+training:
+  epochs: 20
+  optimizer: adamw
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  warmup_frac: 0.05        # linear warmup for the first 5% of steps, then cosine decay
+  grad_clip: 1.0           # gradient-norm clipping
+  ema_decay: 0.998         # exponential moving average of weights; EMA weights are evaluated
+  amp: true                # bf16 mixed precision
+  focal_alpha: 0.25        # segmentation loss = focal (alpha, gamma) + Dice, for all roles
+  focal_gamma: 2.0
+  pos_share_within: 0.7    # scenario-balanced sampler: 70% of each scenario's draws are anomaly frames
+  # Checkpoint selection (no test data is used):
+  smooth_window: 3         # val macro AP is smoothed over a 3-epoch window
+  select_min_frac: 0.5     # only epochs in the second half of training can be selected
+                           # (consistent with results: the earliest selected epoch is 10 of 20)
