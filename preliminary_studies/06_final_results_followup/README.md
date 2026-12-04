@@ -23,17 +23,6 @@
      U-Net, home held out, seed 43, the teacher was 0.049 below the baseline yet the student gained 0.008;
      the student beat its own teacher in 5 of 12 runs. Part of the gain may come from soft teacher targets
      in general rather than from depth.
-- **What it adds to the report:**
-  - Q1 adds **new numbers** that are not in the final report draft (the ranking comparison and the
-    selected-vs-last check), and a new limitation for §7.
-  - Q2 adds **interpretation, not new data**. Its inputs are the T−B and S−B columns of the report's
-    Table 2, and the report already notes the related facts (5 of 12 runs where the student beats its
-    teacher in §5.2; the U-Net home seed 43 exception in §5.1). What the report does not do is ask whether
-    the two columns go together, or whether the gain comes from depth at all. Its Table 3 "recovery" ratio,
-    (S−B)/(T−B), assumes the student's gain is a share of the teacher's depth advantage; ratios such as
-    200% (SegFormer-B0, seed 43) and a student gain where T−B is negative do not fit that assumption.
-    Q2 explains why and points to the missing control (an RGB-only teacher) for §7 and §8.
-- **Caveat:** 12 runs and 2 seeds; the correlations are imprecise and should be read as weak evidence.
 
 ## How Q1 works: does validation rank the models correctly?
 
@@ -160,39 +149,3 @@ but weak.
 | `outputs/q1_rank_agreement.csv` | Q1 per architecture and held-out family |
 | `outputs/q1_selected_vs_last.csv` | Q1 per model: selected vs. last checkpoint on test |
 | `outputs/q2_teacher_vs_student.csv` | Q2 per run: teacher lead and student gain |
-
-## Draft text for the final report
-
-**For §5.3 or §7 (validation as a guide to unseen families):**
-
-> Checkpoints were selected on validation macro AP, which measures unseen objects from the training
-> families. To test whether this carries over to an unseen family, we compared, for each architecture and
-> held-out family, the six models that share the same validation and test sets. Validation ranked a pair
-> of models in the same order as test in 58 of 90 comparisons (64%, against 50% by chance; mean Spearman
-> ρ = 0.34), and reversed the ranking for SegFormer-B0 with the special family held out (ρ = −0.37). The
-> validation-selected checkpoint was also no better than the last epoch on test (better in 17 and worse in
-> 12 of the 29 models where they differed; mean difference −0.001 AP). Validation on familiar families is
-> therefore only a weak guide to performance on a new family, which limits checkpoint selection and any
-> model comparison made on validation alone.
-
-**For the end of §5.2 (is the student's gain due to depth?).** No new table is needed; it builds on
-Tables 2 and 3:
-
-> If distillation transfers what depth teaches, the student should gain most where depth helped the
-> teacher most. Comparing the T − B and S − B columns of Table 2, the two were only weakly related across
-> the 12 runs (Spearman ρ = 0.17, p = 0.60). With U-Net and the home family held out under seed 43, the
-> teacher scored 0.049 below the baseline, yet the student still gained 0.008; and, as noted above, the
-> student beat its own teacher in 5 of 12 runs. This is also why the recovery ratios in Table 3 can exceed
-> 100%: the student's gain is not simply a share of the teacher's depth advantage. Part of the gain may
-> therefore come from training on soft teacher targets in general rather than from depth specifically.
-
-**For §7 (add to "Limited statistical robustness" or as its own point):**
-
-> We cannot separate the effect of depth from the general effect of distillation: the student's gains were
-> only weakly related to the teacher's depth advantage (§5.2), and we did not train a control student
-> distilled from an RGB-only teacher.
-
-**For §8 (future work, after "systematic tuning of the distillation weight and temperature"):**
-
-> A control in which the student is distilled from an RGB-only teacher would show how much of the
-> student's gain comes from depth itself.
