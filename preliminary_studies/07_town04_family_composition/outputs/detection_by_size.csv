@@ -1,0 +1,13 @@
+run,size_bin,positive_frames,hit_rate,mean_recall
+baseline_segformer (03),1-99 px,174,0.0,0.0
+baseline_segformer (03),100-999 px,39,0.179,0.159
+baseline_segformer (03),"1,000-9,999 px",74,0.027,0.027
+baseline_segformer (03),">=10,000 px",138,0.0,0.0
+rgb_student (05),1-99 px,174,0.017,0.006
+rgb_student (05),100-999 px,39,0.333,0.261
+rgb_student (05),"1,000-9,999 px",74,0.054,0.026
+rgb_student (05),">=10,000 px",138,0.007,0.0
+rgb_student_lofo_special (05),1-99 px,537,0.164,0.064
+rgb_student_lofo_special (05),100-999 px,471,0.085,0.041
+rgb_student_lofo_special (05),"1,000-9,999 px",238,0.063,0.039
+rgb_student_lofo_special (05),">=10,000 px",494,0.089,0.004

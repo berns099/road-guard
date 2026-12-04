@@ -1,0 +1,14 @@
+object,positive_frames,median_px,hit_rate,mean_recall
+piratepropskey,79,3.0,0.266,0.182
+constructionclindro,112,11.5,0.027,0.004
+constructioncubo,41,16.0,0.341,0.197
+bmwbear,32,26.0,0.0,0.0
+heart,56,39.5,0.607,0.255
+gasbottlesome,104,55.5,0.279,0.086
+tire,200,105.0,0.025,0.002
+packsack07,77,127.0,0.26,0.126
+naga,400,408.0,0.025,0.0
+thresurechest,39,834.0,0.308,0.206
+transparenthorse,200,2036.5,0.18,0.0
+crateswhiteblue,200,214882.5,0.0,0.0
+vate01,200,272995.5,0.015,0.0
