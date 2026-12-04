@@ -6,8 +6,7 @@
   build a frame-level manifest, then split by scenario (random 70/15/15) and by anomaly family (LOFO).
 - **Finding:** Town04 alone has only 26 anomaly scenarios (5,200 frames). Models trained on it generalized
   poorly to held-out families, which led to adding Towns 03 and 06 (midterm report §2.4).
-- **Status:** Superseded. The final study used 3 towns (111 scenarios) and a different validation split
-  (whole objects held out). The code is in `code/` (`preparation.py`, `manifest.py`, `splits.py`)
+- **Status:** Completed. The code is in `code/` (`preparation.py`, `manifest.py`, `splits.py`)
   and comes from this stage.
 
 | File | What it is |

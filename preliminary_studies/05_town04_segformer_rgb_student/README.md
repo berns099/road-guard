@@ -17,7 +17,7 @@
     mainly to object boundaries.
 - **What it led to:** focal + Dice on anomaly frames only, anomaly oversampling and checkpoint
   selection on validation AP are all part of the final recipe (report §3.3, §4.2).
-- **Status:** Superseded by the final 3-town teacher → baseline → student runs.
+- **Status:** Completed.
 
 | File | What it is |
 |---|---|

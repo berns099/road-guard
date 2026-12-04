@@ -6,7 +6,7 @@
   Trains only on `lofo_split=train`, selects the checkpoint on validation AP, never looks at test.
 - **Finding:** Established the leave-one-family-out protocol and checkpoint selection on validation AP,
   both used in the final study. Fill in: the validation AP reached.
-- **Status:** Superseded by the 3-town U-Net runs in the final study.
+- **Status:** Completed.
 
 | File | What it is |
 |---|---|

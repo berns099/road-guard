@@ -6,8 +6,7 @@
   *before* any resizing or normalization (sources: CARLA 0.9.14 depth camera docs, AnoVox `calculate_depth()`).
   Checked on example frames and on depth around anomaly objects.
 - **Finding:** Decoding is correct, and anomaly objects are visible in depth.
-- **Status:** **Probably used by the final pipeline.** The teacher's depth noise is specified in meters
-  (`depth_noise_std_m: 1.0`). If confirmed, move `roadguard_depth.py` to `src/roadguard/data/depth.py`.
+- **Status:** Completed
 
 | File | What it is |
 |---|---|

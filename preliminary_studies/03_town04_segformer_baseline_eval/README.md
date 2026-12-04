@@ -20,7 +20,7 @@
   | Oversample anomaly frames | Yes: 70% of draws are anomaly frames |
   | Select the checkpoint on a better metric than loss | Yes: smoothed validation macro AP |
   | Compute Dice only on frames with an anomaly | Not recorded |
-- **Status:** Superseded (Town04 only, normal scenes included, checkpoint chosen on validation loss).
+- **Status:** Completed.
 
 | File | What it is |
 |---|---|
