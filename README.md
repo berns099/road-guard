@@ -18,7 +18,6 @@ Towns 03, 04 and 06). See the [poster](docs/poster.png) and the reports in [`doc
 | `analysis/aggregate_results.py` | Rebuilds every reported number from `results/runs/` |
 | `data/` | Where the AnoVox data comes from (the data itself is not stored here) |
 | `preliminary_studies/` | Earlier Town04 studies by individual members, with their findings |
-| `src/` | Town04 data-preparation code (see `preliminary_studies/02_town04_data_prep`) |
 
 ## Reproduce the reported numbers (no GPU needed)
 
