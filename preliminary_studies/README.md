@@ -23,7 +23,7 @@ Unlike the folders above, this one analyzes the final 3-town results (`../result
 
 | Folder | Author | Date | Question | Finding / what it adds |
 |---|---|---|---|---|
-| [06_final_results_followup](06_final_results_followup) | [your name] | Dec 2026 | Does validation predict the unseen family? Does the student's gain follow the teacher's depth advantage? | Validation ranks models the same as test only 64% of the time; student gain is only weakly related to teacher lead (ρ = 0.17). Adds two limitations and a future-work control. |
+| [06_final_results_followup](06_final_results_followup) | Yi Heng Joshua Wu | Dec 2026 | Does validation predict the unseen family? Does the student's gain follow the teacher's depth advantage? | Validation ranks models the same as test only 64% of the time; student gain is only weakly related to teacher lead (ρ = 0.17). Adds two limitations and a future-work control. |
 
 Authors, dates and findings follow the final report's contribution statement and each study's
 output files. Each author: please check your own row and folder README.

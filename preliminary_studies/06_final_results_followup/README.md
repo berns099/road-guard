@@ -3,7 +3,7 @@
 > **Unlike folders 01–05**, this is not earlier Town04 work: it analyzes the **final** 3-town
 > results in [`../../results/runs/`](../../results/runs). It needs no GPU and no data.
 
-- **Author:** [your name] · **Date:** Dec 2026
+- **Author:** Yi Heng Joshua Wu · **Date:** Dec 2026
 - **Run:** `python preliminary_studies/06_final_results_followup/analysis.py`
 - **Questions:**
   1. Does validation performance predict performance on the unseen (test) family? Every checkpoint
